@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário Torcedor</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+     <div class="container">
+        <h1>Cadastro de Torcedor</h1>
+        <form id="cadastro" action="#" method="post">
+
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" required>
+            
+            <label for="cpf">CPF:</label>
+            <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required> 
+
+            <label for="sociotorcedor">Você é Sócio-Torcedor do seu time?</label>
+
+              <div class="sim">
+               <input type="radio" id="sim" name="socio_torcedor" value="sim" />
+               <label for="sim">Sim</label>
+             </div>
+         
+             <div class="não">
+               <input type="radio" id="nao" name="socio_torcedor" value="nao" />
+               <label for="nao">Não</label>
+             </div>
+
+            <label for="times">Time do coração</label>
+            <select id="times" name="times" required>
+                <option value="">Selecione</option>
+                <option value="atletico-mg">Atlético-MG</option>
+                <option value="bahia">Bahia</option>
+                <option value="botafogo">Botafogo</option>
+                <option value="ceara">Ceará</option>
+                <option value="corinthians">Corinthians</option>
+                <option value="cruzeiro">Cruzeiro</option>
+                <option value="flamengo">Flamengo</option>
+                <option value="fluminense">Fluminense</option>
+                <option value="fortaleza">Fortaleza</option>
+                <option value="gremio">Grêmio</option>
+                <option value="internacional">Internacional</option>
+                <option value="juventude">Juventude</option>
+                <option value="mirassol">Mirassol</option>
+                <option value="palmeiras">Palmeiras</option>
+                <option value="redbull">Red Bull Bragantino</option>
+                <option value="santos">Santos</option>
+                <option value="saopaulo">São Paulo</option>
+                <option value="sport">Sport</option>
+                <option value="vasco">Vasco da Gama</option>
+                <option value="vitoria">Vitória</option>
+            </select>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
